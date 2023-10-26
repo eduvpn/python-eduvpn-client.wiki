@@ -12,6 +12,7 @@ $ wget -O- https://app.eduvpn.org/linux/v4-dev/deb/app+linux+dev@eduvpn.org.asc 
 $ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/eduvpn-v4-dev.gpg] https://app.eduvpn.org/linux/v4-dev/deb/ bullseye main" | sudo tee /etc/apt/sources.list.d/eduvpn-v4-dev.list
 $ sudo apt update
 $ sudo apt install eduvpn-client
+$ sudo apt upgrade
 ```
 
 ### Debian 12
@@ -23,6 +24,7 @@ $ wget -O- https://app.eduvpn.org/linux/v4-dev/deb/app+linux+dev@eduvpn.org.asc 
 $ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/eduvpn-v4-dev.gpg] https://app.eduvpn.org/linux/v4-dev/deb/ bookworm main" | sudo tee /etc/apt/sources.list.d/eduvpn-v4-dev.list
 $ sudo apt update
 $ sudo apt install eduvpn-client
+$ sudo apt upgrade
 ```
 
 ### Ubuntu 20.04
@@ -34,6 +36,7 @@ $ wget -O- https://app.eduvpn.org/linux/v4-dev/deb/app+linux+dev@eduvpn.org.asc 
 $ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/eduvpn-v4-dev.gpg] https://app.eduvpn.org/linux/v4-dev/deb/ focal main" | sudo tee /etc/apt/sources.list.d/eduvpn-v4-dev.list
 $ sudo apt update
 $ sudo apt install eduvpn-client
+$ sudo apt upgrade
 ```
 
 ### Ubuntu 22.04
@@ -45,6 +48,7 @@ $ wget -O- https://app.eduvpn.org/linux/v4-dev/deb/app+linux+dev@eduvpn.org.asc 
 $ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/eduvpn-v4-dev.gpg] https://app.eduvpn.org/linux/v4-dev/deb/ jammy main" | sudo tee /etc/apt/sources.list.d/eduvpn-v4-dev.list
 $ sudo apt update
 $ sudo apt install eduvpn-client
+$ sudo apt upgrade
 ```
 
 ### Ubuntu 23.04
@@ -56,6 +60,7 @@ $ wget -O- https://app.eduvpn.org/linux/v4-dev/deb/app+linux+dev@eduvpn.org.asc 
 $ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/eduvpn-v4-dev.gpg] https://app.eduvpn.org/linux/v4-dev/deb/ lunar main" | sudo tee /etc/apt/sources.list.d/eduvpn-v4-dev.list
 $ sudo apt update
 $ sudo apt install eduvpn-client
+$ sudo apt upgrade
 ```
 
 ### Linux Mint 20.x
@@ -67,6 +72,7 @@ $ wget -O- https://app.eduvpn.org/linux/v4-dev/deb/app+linux+dev@eduvpn.org.asc 
 $ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/eduvpn-v4-dev.gpg] https://app.eduvpn.org/linux/v4-dev/deb/ focal main" | sudo tee /etc/apt/sources.list.d/eduvpn-v4-dev.list
 $ sudo apt update
 $ sudo apt install eduvpn-client
+$ sudo apt upgrade
 ```
 
 ### Linux Mint 21.x
@@ -78,6 +84,7 @@ $ wget -O- https://app.eduvpn.org/linux/v4-dev/deb/app+linux+dev@eduvpn.org.asc 
 $ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/eduvpn-v4-dev.gpg] https://app.eduvpn.org/linux/v4-dev/deb/ jammy main" | sudo tee /etc/apt/sources.list.d/eduvpn-v4-dev.list
 $ sudo apt update
 $ sudo apt install eduvpn-client
+$ sudo apt upgrade
 ```
 
 ### Fedora (37 & 38 & 39)
@@ -92,6 +99,7 @@ baseurl=https://app.eduvpn.org/linux/v4-dev/rpm/fedora-$releasever-$basearch
 gpgcheck=1
 EOF
 $ sudo dnf install eduvpn-client
+$ sudo dnf upgrade
 ```
 
 ### CentOS (Stream 9)
@@ -106,4 +114,5 @@ baseurl=https://app.eduvpn.org/linux/v4-dev/rpm/centos-stream+epel-next-9-$basea
 gpgcheck=1
 EOF
 $ sudo dnf install eduvpn-client
+$ sudo dnf upgrade
 ```
