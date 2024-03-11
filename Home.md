@@ -1,1 +1,1 @@
-Welcome to the python-eduvpn-client wiki!
+This wiki is not used. For docs, see: https://docs.eduvpn.org/client/linux/
